@@ -1,6 +1,6 @@
 # Mini Data Lake + Data Warehouse
 
-Proyecto educativo de Ingeniería de Datos utilizando Docker, Jupyter,
+Proyecto de Ingeniería de Datos utilizando Docker, Jupyter,
 MinIO, PostgreSQL y una API externa.
 
 El objetivo es construir un pipeline completo desde la ingesta de datos
@@ -41,76 +41,7 @@ El proyecto utiliza Docker Compose para levantar:
 - PostgreSQL
 - Adminer
 
-### Jupyter
 
-Entorno de trabajo para ejecutar los notebooks.
-
-Puerto:
-
-```
-http://localhost:8888
-```
-
-Token configurado:
-
-```
-profesor
-```
-
-
-
-### MinIO
-
-Data Lake / almacenamiento de objetos.
-
-API:
-
-```
-http://localhost:9000
-```
-
-Consola:
-
-```
-http://localhost:9001
-```
-
-Credenciales iniciales:
-
-```
-Usuario: minioadmin
-Password: minioadmin
-```
-
-
-
-### PostgreSQL
-
-Base de datos / Data Warehouse.
-
-Puerto:
-
-```
-5432
-```
-
-Base de datos:
-
-```
-dw
-```
-
-Usuario:
-
-```
-postgres
-```
-
-Password:
-
-```
-postgres
-```
 
 
 
@@ -174,18 +105,6 @@ Ver logs:
 
 ```
 docker compose logs
-```
-
-Detener los servicios:
-
-```
-docker compose stop
-```
-
-Eliminar los contenedores:
-
-```
-docker compose down
 ```
 
 
@@ -402,10 +321,6 @@ Para eliminar también los volúmenes:
 docker compose down -v
 ```
 
-ATENCIÓN:
-
-`docker compose down -v` elimina los volúmenes de PostgreSQL y MinIO
-y, por tanto, los datos persistidos.
 
 ## 14. Dependencias
 

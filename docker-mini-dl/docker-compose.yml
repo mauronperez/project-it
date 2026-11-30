@@ -63,7 +63,7 @@ services:
       - "8888:8888"
 
     environment:
-      JUPYTER_TOKEN: profesor
+      JUPYTER_TOKEN: educacionit
 
     volumes:
       - ./notebooks:/home/jovyan/work/notebooks

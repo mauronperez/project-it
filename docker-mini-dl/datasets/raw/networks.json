@@ -31,6 +31,21 @@
       "gbfs_href": "https://saguenay.publicbikesystem.net/customer/gbfs/v2/gbfs.json"
     },
     {
+      "id": "aduriz",
+      "name": "Aduriz en Bici",
+      "location": {
+        "latitude": 42.9294,
+        "longitude": -3.488,
+        "city": "Medina de Pomar",
+        "country": "ES"
+      },
+      "href": "/v2/networks/aduriz",
+      "company": [
+        "Instituto Tecnológico de Castilla y León (ITCL)"
+      ],
+      "system": "bicicard"
+    },
+    {
       "id": "aksu",
       "name": "Aksu",
       "location": {
@@ -988,6 +1003,21 @@
       "gbfs_href": "https://gbfs.beryl.cc/v2_2/Worcester/gbfs.json"
     },
     {
+      "id": "betanzos",
+      "name": "Betanzos",
+      "location": {
+        "latitude": 43.2810597,
+        "longitude": -8.2113155,
+        "city": "Betanzos",
+        "country": "ES"
+      },
+      "href": "/v2/networks/betanzos",
+      "company": [
+        "Instituto Tecnológico de Castilla y León (ITCL)"
+      ],
+      "system": "bicicard"
+    },
+    {
       "id": "bia",
       "name": "BIA",
       "location": {
@@ -1183,7 +1213,8 @@
       "href": "/v2/networks/bicibur",
       "company": [
         "Instituto Tecnológico de Castilla y León (ITCL)"
-      ]
+      ],
+      "system": "bicicard"
     },
     {
       "id": "bicicas",
@@ -3370,6 +3401,156 @@
       "gbfs_href": "https://api.gbfs.ecovelo.mobi/chantrerie/gbfs.json"
     },
     {
+      "id": "charichari-amakusa",
+      "name": "Charichari",
+      "location": {
+        "latitude": 32.4582,
+        "longitude": 130.1922,
+        "city": "Amakusa",
+        "country": "JP"
+      },
+      "href": "/v2/networks/charichari-amakusa",
+      "company": [
+        "Charichari, Inc"
+      ],
+      "system": "Charichari"
+    },
+    {
+      "id": "charichari-fukuoka",
+      "name": "Charichari",
+      "location": {
+        "latitude": 33.5897,
+        "longitude": 130.403,
+        "city": "Fukuoka",
+        "country": "JP"
+      },
+      "href": "/v2/networks/charichari-fukuoka",
+      "company": [
+        "Charichari, Inc"
+      ],
+      "system": "Charichari"
+    },
+    {
+      "id": "charichari-kumamoto-kikuyo",
+      "name": "Charichari",
+      "location": {
+        "latitude": 32.7985,
+        "longitude": 130.7183,
+        "city": "Kumamoto",
+        "country": "JP"
+      },
+      "href": "/v2/networks/charichari-kumamoto-kikuyo",
+      "company": [
+        "Charichari, Inc"
+      ],
+      "system": "Charichari"
+    },
+    {
+      "id": "charichari-kurume",
+      "name": "Charichari",
+      "location": {
+        "latitude": 33.3201,
+        "longitude": 130.5105,
+        "city": "Kurume",
+        "country": "JP"
+      },
+      "href": "/v2/networks/charichari-kurume",
+      "company": [
+        "Charichari, Inc"
+      ],
+      "system": "Charichari"
+    },
+    {
+      "id": "charichari-kuwana",
+      "name": "Charichari",
+      "location": {
+        "latitude": 35.0651,
+        "longitude": 136.6934,
+        "city": "Kuwana",
+        "country": "JP"
+      },
+      "href": "/v2/networks/charichari-kuwana",
+      "company": [
+        "Charichari, Inc"
+      ],
+      "system": "Charichari"
+    },
+    {
+      "id": "charichari-kyoto-otsu",
+      "name": "Charichari",
+      "location": {
+        "latitude": 35.0191,
+        "longitude": 135.7551,
+        "city": "Kyoto/Otsu",
+        "country": "JP"
+      },
+      "href": "/v2/networks/charichari-kyoto-otsu",
+      "company": [
+        "Charichari, Inc"
+      ],
+      "system": "Charichari"
+    },
+    {
+      "id": "charichari-nagoya",
+      "name": "Charichari",
+      "location": {
+        "latitude": 35.1847,
+        "longitude": 136.9,
+        "city": "Nagoya",
+        "country": "JP"
+      },
+      "href": "/v2/networks/charichari-nagoya",
+      "company": [
+        "Charichari, Inc"
+      ],
+      "system": "Charichari"
+    },
+    {
+      "id": "charichari-saga",
+      "name": "Charichari",
+      "location": {
+        "latitude": 33.2615,
+        "longitude": 130.2989,
+        "city": "Saga",
+        "country": "JP"
+      },
+      "href": "/v2/networks/charichari-saga",
+      "company": [
+        "Charichari, Inc"
+      ],
+      "system": "Charichari"
+    },
+    {
+      "id": "charichari-tokyo",
+      "name": "Charichari",
+      "location": {
+        "latitude": 35.7003,
+        "longitude": 139.8002,
+        "city": "Tokyo",
+        "country": "JP"
+      },
+      "href": "/v2/networks/charichari-tokyo",
+      "company": [
+        "Charichari, Inc"
+      ],
+      "system": "Charichari"
+    },
+    {
+      "id": "charichari-yobuko",
+      "name": "Charichari",
+      "location": {
+        "latitude": 33.5382,
+        "longitude": 129.8957,
+        "city": "Yobuko",
+        "country": "JP"
+      },
+      "href": "/v2/networks/charichari-yobuko",
+      "company": [
+        "Charichari, Inc"
+      ],
+      "system": "Charichari"
+    },
+    {
       "id": "chartered-bike-bhopal",
       "name": "Chartered Bike",
       "location": {
@@ -3722,6 +3903,21 @@
         "Municipiul Cluj-Napoca"
       ],
       "system": "Clujbike"
+    },
+    {
+      "id": "clunia-volve",
+      "name": "Clunia Volve",
+      "location": {
+        "latitude": 41.784,
+        "longitude": -3.3656,
+        "city": "Peñalba de Castro",
+        "country": "ES"
+      },
+      "href": "/v2/networks/clunia-volve",
+      "company": [
+        "Instituto Tecnológico de Castilla y León (ITCL)"
+      ],
+      "system": "bicicard"
     },
     {
       "id": "cork",
@@ -4866,6 +5062,21 @@
       "system": "Encicla"
     },
     {
+      "id": "enkbike",
+      "name": "ENKbike",
+      "location": {
+        "latitude": 43.2,
+        "longitude": -3.2,
+        "city": "Enkarterri",
+        "country": "ES"
+      },
+      "href": "/v2/networks/enkbike",
+      "company": [
+        "Instituto Tecnológico de Castilla y León (ITCL)"
+      ],
+      "system": "bicicard"
+    },
+    {
       "id": "enna",
       "name": "Enna",
       "location": {
@@ -5069,20 +5280,6 @@
       "href": "/v2/networks/ganxeta-reus",
       "company": [
         "REUS MOBILITAT I SERVEIS, S.A. (RMS)"
-      ]
-    },
-    {
-      "id": "gbici",
-      "name": "Gbici",
-      "location": {
-        "latitude": 40.308,
-        "longitude": -3.7301,
-        "city": "Getafe",
-        "country": "ES"
-      },
-      "href": "/v2/networks/gbici",
-      "company": [
-        "Instituto Tecnológico de Castilla y León (ITCL)"
       ]
     },
     {
@@ -5326,7 +5523,7 @@
         "Metz Métropole",
         "Fifteen SAS"
       ],
-      "gbfs_href": "https://gbfs.partners.fifteen.eu/gbfs/2.2/metz/gbfs.json"
+      "gbfs_href": "https://gbfs.graoulib.fifteen.eu/gbfs/metz/gbfs.json"
     },
     {
       "id": "greenbikeslc",
@@ -5374,6 +5571,20 @@
         "Nextbike GmbH"
       ],
       "system": "Nextbike"
+    },
+    {
+      "id": "gyorbike",
+      "name": "GyőrBike",
+      "location": {
+        "latitude": 47.6875,
+        "longitude": 17.6504,
+        "city": "Győr",
+        "country": "HU"
+      },
+      "href": "/v2/networks/gyorbike",
+      "company": [
+        "Győr Projekt Kft."
+      ]
     },
     {
       "id": "hellocycling-aichi",
@@ -6130,21 +6341,6 @@
       "ebikes": true
     },
     {
-      "id": "kotobike",
-      "name": "Kotobike",
-      "location": {
-        "latitude": 35.0115,
-        "longitude": 135.7518,
-        "city": "京都 (Kyoto)",
-        "country": "JP"
-      },
-      "href": "/v2/networks/kotobike",
-      "company": [
-        "QBEI.inc"
-      ],
-      "gbfs_href": "https://app.kotobike.jp/api/exposed/v2/gbfs/gbfs.json"
-    },
-    {
       "id": "krotower",
       "name": "KROTOWER",
       "location": {
@@ -6738,6 +6934,23 @@
       "system": "Nextbike"
     },
     {
+      "id": "mevo",
+      "name": "Mevo",
+      "location": {
+        "latitude": 54.3476,
+        "longitude": 18.6522,
+        "city": "Tricity",
+        "country": "PL"
+      },
+      "href": "/v2/networks/mevo",
+      "company": [
+        "Inurba Gdańsk",
+        "City Bike Global, S.A"
+      ],
+      "source": "https://rowermevo.pl/en/open-data/realtime",
+      "gbfs_href": "https://gbfs.urbansharing.com/rowermevo.pl/gbfs.json"
+    },
+    {
       "id": "mibici-guadalajara",
       "name": "MIBICI",
       "location": {
@@ -6906,6 +7119,22 @@
       ],
       "ebikes": true,
       "gbfs_href": "https://detroit.publicbikesystem.net/customer/gbfs/v2/gbfs.json"
+    },
+    {
+      "id": "mol-bubi",
+      "name": "MOL Bubi",
+      "location": {
+        "latitude": 47.4998,
+        "longitude": 19.0492,
+        "city": "Budapest",
+        "country": "HU"
+      },
+      "href": "/v2/networks/mol-bubi",
+      "company": [
+        "BKK Centre for Budapest Transport",
+        "Citybike Global S.A."
+      ],
+      "gbfs_href": "https://gbfs.urbansharing.com/molbubi.hu/gbfs.json"
     },
     {
       "id": "monabike",
@@ -12173,10 +12402,15 @@
       },
       "href": "/v2/networks/vlille",
       "company": [
-        "Keolis"
+        "Keolis",
+        "ilévia"
       ],
-      "system": "Keolis",
-      "source": "https://data.lillemetropole.fr/catalogue/dataset/c8166e8f-36a2-40ca-af1a-a00ab1fb20f7"
+      "source": "https://transport.data.gouv.fr/datasets/ilevia-vlille-disponibilite-en-temps-reel",
+      "license": {
+        "name": "Licence Ouverte 2.0",
+        "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+      },
+      "gbfs_href": "https://media.ilevia.fr/opendata/gbfs.json"
     },
     {
       "id": "vrn-nextbike",

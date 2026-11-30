@@ -23,6 +23,9 @@ services:
       spark-master:
         condition: service_healthy
     command: /opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker spark://spark-master:7077
+    environment:
+      SPARK_WORKER_CORES: 2
+      SPARK_WORKER_MEMORY: 2g
     ports:
       - "8081:8081"
     volumes:
@@ -37,13 +40,44 @@ services:
     depends_on:
       spark-master:
         condition: service_healthy
+      minio-init:
+        condition: service_completed_successfully
     ports:
       - "8888:8888"
+      - "4040:4040"
     volumes:
       - ./notebook:/opt/spark-notebooks
       - ./data:/opt/spark-data
     networks:
       - spark-net
+
+  minio:
+    image: minio/minio
+    container_name: minio
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    ports:
+      - "9000:9000"   # API S3 (la usa Spark)
+      - "9001:9001"   # consola web
+    volumes:
+      - minio_data:/data
+    networks:
+      - spark-net
+
+  minio-init:
+    image: minio/mc
+    depends_on:
+      - minio
+    networks:
+      - spark-net
+    entrypoint: >
+      /bin/sh -c "until mc alias set local http://minio:9000 minioadmin minioadmin; do sleep 2; done &&
+      mc mb -p local/datalake"
+
+volumes:
+  minio_data:
 
 networks:
   spark-net:
