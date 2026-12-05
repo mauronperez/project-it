@@ -41,7 +41,6 @@ Metadatos      metadata.json  (esquema, particiones, snapshots)
 Datos          data files (Parquet / ORC / Avro) + delete files
 ```
 
-Los ficheros no se modifican una vez escritos. Este es el árbol de las versiones 1 a 3 de la especificación.
 
 ---
 
