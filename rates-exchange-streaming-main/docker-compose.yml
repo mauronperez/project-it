@@ -129,8 +129,12 @@ services:
       - postgres
     volumes:
     - grafana_data:/var/lib/grafana
+    
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: admin123
   mongodb:
-    image: mongo:latest
+    image: mongo:8.2
     container_name: mongodb
     ports:
       - "27017:27017"
